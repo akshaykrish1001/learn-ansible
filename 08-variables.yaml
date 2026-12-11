@@ -7,7 +7,7 @@
       private: false
     - name: password
       prompt: Please enter your password
-      private: true
+      private: false
   tasks:
     - name: print variables
       ansible.builtin.debug:

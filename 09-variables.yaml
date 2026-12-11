@@ -1,0 +1,6 @@
+- name: variables from inventory
+  hosts: roboshop_sample
+  tasks:
+    - name: print variables
+      ansible.builtin.debug:
+        msg: "Hi, I am learning {{ course }} from {{ trainer }}, duration is {{ duration }}"

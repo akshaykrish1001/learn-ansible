@@ -1,5 +1,5 @@
 - name: verify connectivity
   hosts: roboshop_sample
   tasks:
-- : check server connectivity
+- name: check server connectivity
   ping: 

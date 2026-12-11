@@ -1,0 +1,11 @@
+- name : variables deployment
+  hosts: local
+  connection: local
+  vars:
+    course: "Devops"
+    name: "Akshay"
+  tasks:
+    - name: print variables
+      ansible.builtin.debug:
+       msg: "I am learning {{course}} and my name is {{name}}"
+

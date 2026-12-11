@@ -1,0 +1,6 @@
+- name: Roboshop deployment
+  hosts: roboshop_sample
+  tasks:
+    - name: Print deployment message
+      ansible.builtin.debug:
+        msg: "Roboshop deployment is starting"

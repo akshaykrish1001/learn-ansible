@@ -1,0 +1,15 @@
+- name: variables demo
+  hosts: local
+  connection: local
+  vars:
+    property: "100acres"
+  tasks:
+    - name: Task 1
+      ansible.builtin.debug:
+        msg: "Hi, I got {{ property }} from my father"
+
+    - name: Task 2
+      vars:
+        property: "10acres"
+      ansible.builtin.debug:
+        msg: "Hi, I got {{ property }} from my father"

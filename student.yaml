@@ -1,0 +1,27 @@
+- server_name: shell-script
+  instance_type: t3.micro
+  private_ip: 172.31.29.203
+  role: control node
+  software:
+  - name: ansible
+    status: installed
+  - name: git
+    status: installed
+  configuration:
+    OS: Linux
+    cloud: AWS
+    user: ec2-user
+
+- server_name: roboshop-sample
+  instance_type: t3.micro
+  private_ip: 172.31.42.151
+  role: managed node
+  software:
+  - name: ansible
+    status: installed
+  - name: nginx
+    status: installed
+  configuration:
+    OS: Linux
+    cloud: AWS
+    user: ec2-user

@@ -1,0 +1,21 @@
+- name: Application preparation
+  hosts: roboshop_sample
+  tasks:
+    - name: Check prerequisites
+      ansible.builtin.debug:
+        msg: "Checking application prerequisites"
+
+    - name: Prepare environment
+      ansible.builtin.debug:
+        msg: "Application environment is ready"
+
+- name: Application deployment
+  hosts: roboshop_sample
+  tasks:
+    - name: Start deployment
+      ansible.builtin.debug:
+        msg: "Starting RoboShop deployment"
+
+    - name: Complete deployment
+      ansible.builtin.debug:
+        msg: "RoboShop deployment completed"

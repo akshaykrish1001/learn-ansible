@@ -1,0 +1,24 @@
+{
+    "firstName": "Akshay",
+    "lastName": "Krishna",
+    "designation": "DevOps Engineer",
+    "addresses": [
+        {
+            "type": "permanent",
+            "doorNo": "2-105",
+            "streetName": "Main Street",
+            "city": "Hyderabad"
+        },
+        {
+            "type": "temporary",
+            "doorNo": "4-206",
+            "streetName": "Park Street",
+            "city": "San Antonio"
+        }
+    ],
+    "skills": {
+        "OS": "Linux",
+        "IDE": "VsCode",
+        "CM": "Ansible"
+    }
+}

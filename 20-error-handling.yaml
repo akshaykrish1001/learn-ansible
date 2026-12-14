@@ -13,5 +13,5 @@
        msg: "{{user_output}}"
     
    - name: create user
-     command: useradd roboshop
+     command: useradd roboshopu
      when: user_output.rc!=0

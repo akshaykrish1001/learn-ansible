@@ -4,7 +4,7 @@
   become: yes
   tasks:
    - name: check roboshop user exist or not
-     command: id roboshop
+     command: id roboshopu
      register: user_output
      ignore_errors: true
    

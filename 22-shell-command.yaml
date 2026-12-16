@@ -7,7 +7,17 @@
       shell: cat /etc/passwd | grep ec2-user
       register: ec2_user_output
 
+    - name: test the command module
+      shell: ls -la > /tmp/files.txt
+      register: files_output
+
     - name: print
       debug: 
+       msg: "{{files_output}}"
+
+    - name: print files info
+      debug: 
        msg: "{{ec2_user_output}}"
+    
+    
     
